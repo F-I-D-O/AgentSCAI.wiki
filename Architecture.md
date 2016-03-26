@@ -14,8 +14,18 @@ AgentAI has these main ideas:
 * **Non-deterministic behaviur**: All decisions can be made by random from the predefined set of activities. Now it's only partialy implemented, but the system is designed the way that all decisions could by chosen from unlimited number of activities.
 
 ## Agents
+Agents are the base element of the AI. Every frame,every agent run his logic. There are two byse types of agent:
+* **Unit Agent:** Represent unit in the game. Every unit has his own class.
+* **Command Agent:** Represent som virtual unit. Most of the time is some kind of chief.
+
 ## Chain of Command
+The chain of command is very strict and very versatile in the same time. when it comes to obedience, it's strict, subordinate agents has to obey the orders. But how they do that, is upon them. 
+
+The number of levels in hierarchy is not limited. Minimal hierarchy consist of Commander, main command unit that distributes all resources, both materials and units, and subordinate agents. ut you can create thre, four or even more levels of hierarchy. 
+
 ### Order System
+
+
 ### Requests and Information Messages
 ## Activities
 ### Activiy Lifecycle
