@@ -4,14 +4,15 @@ The following software have to be instaled prior to AgentAI:
 * [BWAPI](https://github.com/bwapi/bwapi) - latest version
 * [BWTA2](https://bitbucket.org/auriarte/bwta2/overview) - latest version
 
-# Download
+# Installation
+## Download
 Simply clone the repo to your machine
 
-# Configure BWAPI
+## Configure BWAPI
 Only configuration needed is one line in bwapi configuration file. It's located in: ...\StarCraft\bwapi-data\bwapi.ini. Change the line _ai = AI path_ to _ai = NULL_ 
 
-# Project configuration
+## Project configuration
 BWMirror currently don't support 64bit java. You have to set the JRE for the project to 32bit JRE. 
 
-# Run
+## Run
 Simply run the bot from your IDE.
