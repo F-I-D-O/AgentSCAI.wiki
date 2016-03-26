@@ -12,3 +12,12 @@ AgentAI has these main ideas:
 * **Hierarchy:** As in the real army, AgentAI uses hierarchical chain of command. 
 * **Abstraction and Isolation**: There is no information base or information manager. Subordinate unit has only local info, can request additional info from superior unit if it’s essential. Superior unit has only abstract info, but it has no idea about local situation
 * **Non-deterministic behaviur**: All decisions can be made by random from the predefined set of activities. Now it's only partialy implemented, but the system is designed the way that all decisions could by chosen from unlimited number of activities.
+
+## Agents
+## Chain of Command
+### Order System
+### Requests and Information Messages
+## Activities
+### Activiy Lifecycle
+## Decision Making
+### Non-deterministic Decisions
