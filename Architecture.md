@@ -10,5 +10,5 @@ AgentAI is not designed as an competition bot, instead, it's some kind of framew
 AgentAI has these main ideas:
 * **Multi-agent:** Bot is strictly agent-based. All in-game units is represented by an agent. Moreover, there are many agents who hasn't in-game representation.
 * **Hierarchy:** As in the real army, AgentAI uses hierarchical chain of command. 
-* **Abstraction and Isolation**: There is no information base or information manager. Subordinate unit has only local info, can request additional info from superior unit if it’s essential. Superior unit has only abstract info, but it has no idea aout local situation
+* **Abstraction and Isolation**: There is no information base or information manager. Subordinate unit has only local info, can request additional info from superior unit if it’s essential. Superior unit has only abstract info, but it has no idea about local situation
 * **Non-deterministic behaviur**: All decisions can be made by random from the predefined set of activitie. Now it's only partialy implemented, but the system is designed the way that all decisions could by chosen from unlimited number of activities.
