@@ -23,7 +23,7 @@ The chain of command is very strict and very versatile in the same time. When it
 
 ![Chain of Command](https://github.com/F-I-D-O/AgentAI/blob/master/wiki/chain%20of%20command.PNG)
 
-Implementation of the chain of command is displayd in the picture. The number of levels in hierarchy is not limited. Minimal hierarchy (green in the picture) consist of Commander, main command unit that distributes all resources, both materials and units, and unit agents. ut you can create thre, four or even more levels of hierarchy. 
+Implementation of the chain of command is displayd in the picture. The number of levels in hierarchy is not limited. Minimal hierarchy (green in the picture) consist of Commander, main command unit that distributes all resources, both materials and units, and unit agents. But you can create three, four or even more levels of hierarchy. 
 
 ### Order System
 
