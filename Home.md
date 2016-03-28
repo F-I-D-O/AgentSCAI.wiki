@@ -5,3 +5,4 @@ It's rather an experimental architecture than a competition bot. It's based on M
 # Navigation
 * [Installation](https://github.com/F-I-D-O/AgentAI/wiki/Installation)
 * [Architecture](https://github.com/F-I-D-O/AgentAI/wiki/Architecture)
+* [Build your own bot based on AgentAI](https://github.com/F-I-D-O/AgentAI/wiki/Build-your-own-bot)
