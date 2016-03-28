@@ -46,11 +46,13 @@ The difference from orders is that you can send infos and requests to any agent,
 ## Activities
 Allmost all AI logic is in activities. Whenever a strategy is planed, or unit go somewhere or attack, it's becouse the body of an activity say so. If someone would try to transform an existing Starcraft bot to AgentAI, most of the code should be put inside activities.
 
+### Child Activities
+Some activities are complicated, and are naturaly composed from different actions. To share such simple activities, there is a child activity system. Any activity can be run as child activity from another activity. And as in the chain of command, there are no limitations about number of levels, so you can run child activity from nother child activity.
+
 ### Activiy Lifecycle
 Activity lifecycle can be seen in the picture below:
 ![Activiy Lifecycle](https://github.com/F-I-D-O/AgentAI/blob/master/wiki/Activity%20Lifecycle.png)
 
-
-### Child Activities
 ## Decision Making
+
 ### Non-deterministic Decisions
