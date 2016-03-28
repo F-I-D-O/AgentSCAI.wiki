@@ -19,9 +19,11 @@ Agents are the base element of the AI. Every frame,every agent run his logic. Th
 * **Command Agent:** Represent som virtual unit. Most of the time is some kind of chief.
 
 ## Chain of Command
-The chain of command is very strict and very versatile in the same time. when it comes to obedience, it's strict, subordinate agents has to obey the orders. But how they do that, is upon them. 
+The chain of command is very strict and very versatile in the same time. When it comes to obedience, it's strict, subordinate agents has to obey the orders. But how they do that, is upon them. 
 
-The number of levels in hierarchy is not limited. Minimal hierarchy consist of Commander, main command unit that distributes all resources, both materials and units, and subordinate agents. ut you can create thre, four or even more levels of hierarchy. 
+![Chain of Command](https://github.com/F-I-D-O/AgentAI/blob/master/wiki/chain%20of%20command.PNG)
+
+Implementation of the chain of command is displayd in the picture. The number of levels in hierarchy is not limited. Minimal hierarchy (green in the picture) consist of Commander, main command unit that distributes all resources, both materials and units, and unit agents. ut you can create thre, four or even more levels of hierarchy. 
 
 ### Order System
 
