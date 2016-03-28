@@ -38,8 +38,11 @@ Orders cover some special simple actions, like information request from subordin
 
 Goal orders is used to change the goal of subordinate agent. New goal is saved in the goalOrder. The subordinate agent changes goal to the new goal, which possibly results in taking different actions. 
 
-
 ### Requests and Information Messages
+Besides orders, agent can send request and information messages. They are very similar tools, they actualy only differs in the queue they are being puted to. 
+
+The difference from orders is that you can send infos and requests to any agent, not just to the direct subordinate agents. Other difference is that processing request and infos is voluntary, it doesn't have to be implemented in agent. On the other hand, when agent send an order, it knows that it wil,b e processed.
+
 ## Activities
 ### Activiy Lifecycle
 ## Decision Making
