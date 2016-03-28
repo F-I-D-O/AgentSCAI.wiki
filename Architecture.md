@@ -54,5 +54,9 @@ Activity lifecycle can be seen in the picture below:
 ![Activiy Lifecycle](https://github.com/F-I-D-O/AgentAI/blob/master/wiki/Activity%20Lifecycle.png)
 
 ## Decision Making
+Decicion making in AgentAI is done by choosing the activity to run. The most easy thing to do is to choose the ativity by the current goal of the agent. But there can be other criteria, like player race or current game time. But that's still not all, actions can be chosen by combination of these parameters too. 
 
 ### Non-deterministic Decisions
+To make use of many decision parameters ant to make it more difficult for competitors, the random factor can be added to decision making. You can divide the interval between 0 and 1 (or 0% and 100%) to as many posible actions as you want. For example, you can say that if your goal is to rush and your opponent is Protoss, there is 0,7 chance to rush and 0,3 to expand instead. To see how it works, look at the picture below:
+
+![Decision Making](https://github.com/F-I-D-O/AgentAI/blob/master/wiki/Decision%20Making.png)
