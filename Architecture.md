@@ -26,6 +26,17 @@ The chain of command is very strict and very versatile in the same time. When it
 Implementation of the chain of command is displayd in the picture. The number of levels in hierarchy is not limited. Minimal hierarchy (green in the picture) consist of Commander, main command unit that distributes all resources, both materials and units, and unit agents. But you can create three, four or even more levels of hierarchy. 
 
 ### Order System
+Order system is essential for AgentAI. Without orders, all agents behave according to theirs default goals, which means they do not cooperate. Through orders, a strategic goal could transform into conrete goal and activity in Unit Agents. 
+
+![Order System](https://github.com/F-I-D-O/AgentAI/blob/master/wiki/order%20system.PNG)
+
+As you can see in the picture, there is two kind of orders:
+* Order
+* Goal Order
+
+Orders cover some special simple actions, like information request from subordinate agent, or detaching some agents higher up in command chain. They are processed imediately in the frame they have been received.
+
+Goal orders is used to change the goal of subordinate agent. New goal is saved in the goalOrder. The subordinate agent changes goal to the new goal, which possibly results in taking different actions. 
 
 
 ### Requests and Information Messages
