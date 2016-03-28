@@ -44,6 +44,13 @@ Besides orders, agent can send request and information messages. They are very s
 The difference from orders is that you can send infos and requests to any agent, not just to the direct subordinate agents. Other difference is that processing request and infos is voluntary, it doesn't have to be implemented in agent. On the other hand, when agent send an order, it knows that it wil,b e processed.
 
 ## Activities
+Allmost all AI logic is in activities. Whenever a strategy is planed, or unit go somewhere or attack, it's becouse the body of an activity say so. If someone would try to transform an existing Starcraft bot to AgentAI, most of the code should be put inside activities.
+
 ### Activiy Lifecycle
+Activity lifecycle can be seen in the picture below:
+![Activiy Lifecycle](https://github.com/F-I-D-O/AgentAI/blob/master/wiki/Activity%20Lifecycle.png)
+
+
+### Child Activities
 ## Decision Making
 ### Non-deterministic Decisions
