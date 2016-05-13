@@ -6,7 +6,7 @@ To prevent posible confusion, try run the [demo](https://github.com/F-I-D-O/Agen
 ## Build your own AI
 For build your own AI, you can either edit the [demo project](https://github.com/F-I-D-O/AgentSCAI/wiki/Demo), start a new AI from empty project (in root folder, named emptyAI) or even create new maven project. Just remeber to set your IDE to run the project using 32bit Java.
 
-If you have the project implemented, you can start coding. Building AI on AgentSCAI framework can be divided to this areas (from the easiest to the complicated)
+If you have the project created, you can start coding. Building AI on AgentSCAI framework can be divided to this areas (from the easiest to the complicated):
 * Change simple decisions for units
 * Create your own actions
 * Add your own units
