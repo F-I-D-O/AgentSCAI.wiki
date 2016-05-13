@@ -1,8 +1,9 @@
 # Required Software
 The following software have to be instaled prior to AgentAI:
-* Starcraft: Brood War with latest patch (1.16.1.)
+* [Starcraft: Brood War](http://us.blizzard.com/en-us/games/sc/) - with latest patch (1.16.1.)
 * [BWAPI](https://github.com/bwapi/bwapi) - latest version
 * [BWTA2](https://bitbucket.org/auriarte/bwta2/overview) - latest version
+Refer to the projects sites to lear how to install the software.
 
 # Installation
 ## Download
