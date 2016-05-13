@@ -18,4 +18,4 @@ Only configuration needed is one line in bwapi configuration file. It's located 
 BWMirror currently don't support 64bit java. You have to set the JRE for the project to 32bit JRE. 
 
 ## Run
-Simply run the bot from your IDE.
+Simply run one of the [demo](https://github.com/F-I-D-O/AgentSCAI/wiki/Demo) scenarios from your IDE.
