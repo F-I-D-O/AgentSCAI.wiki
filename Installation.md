@@ -5,7 +5,7 @@ The following software have to be installed prior to AgentAI:
 * [BWAPI](https://github.com/bwapi/bwapi) - latest version
 * [BWTA2](https://bitbucket.org/auriarte/bwta2/overview) - latest version
 
-Refer to the projects sites to lear how to install the software.
+Refer to the projects sites to learn how to install the software.
 
 # Installation
 ## Download
