@@ -13,10 +13,10 @@ This scenario shows how you can implement unit fomations centralized or decentra
 This scenario requires special map created for it from one of the [StarCraft benchmark maps](http://www.starcraftai.com/wiki/StarCraft_AI_Benchmarks). This map has built in units that can be used in formation. The map is located in the _maps_ directory in the demo project. You have to copy the map to the StarCraft maps folder located in .../StarCraft/Maps.
 
 ###bwapi.ini configuration
-This scenario require some changes in BWAPI.ini:
+This scenario require some changes in BWAPI.ini (located in ..\StarCraft\bwapi-data\bwapi.ini):
 * change the _map_ for the path to your map
-* change _race_ to Protoss
-* change _enemy\_race_ to Terran.
-* change _game\_type_ to USE_MAP_SETTINGS
+* change _race_ to _Protoss_
+* change _enemy\_race_ to _Terran_.
+* change _game\_type_ to _USE_MAP_SETTINGS_
 
 
