@@ -6,3 +6,17 @@ Demo is a project that demonstrates features of the framework. There are five de
 * Starter: Demo that shows how to use DecisionStorageModule and LearningModule.
 * FormationDemoStarter: This demo shows how to implement some behavior centralized vs. decentralized way. It demonstrates the diferences on the formation example. 
 
+##Formation Test Scenario
+This scenario shows how you can implement unit fomations centralized or decentralized way. It differs from other scenarios that shows how to build complete AI. It also requieres some configuration.
+
+###Map installation
+This scenario requires special map created for it from one of the [StarCraft benchmark maps](http://www.starcraftai.com/wiki/StarCraft_AI_Benchmarks). This map has built in units that can be used in formation. The map is located in the _maps_ directory in the demo project. You have to copy the map to the StarCraft maps folder located in .../StarCraft/Maps.
+
+###bwapi.ini configuration
+This scenario require some changes in BWAPI.ini:
+* change the _map_ for the path to your map
+* change _race_ to Protoss
+* change _enemy\_race_ to Terran.
+* change _game\_type_ to USE_MAP_SETTINGS
+
+
