@@ -1,8 +1,8 @@
-AgentAI is an AI for StarCraft: Brood War. It's developed by David Fiedler. Currently, it can play only as Terran.
+AgentSCAI is an AI framework for StarCraft: Brood War implemented as a hierarchical multi-agent system. It's developed by David Fiedler.
 
-It's rather an experimental architecture than a competition bot. It's based on Multi-agent hierarchical system.
+AgentSCAI is completely based on Multi-agent hierarchical system (hierarchical MAS). In AgentSCAI, not only game units are backed by agents (game agents), but there are also other agents in the command hierarchy that does not have any representation in the game (virtual agents).
 
 # Navigation
 * [Installation](https://github.com/F-I-D-O/AgentAI/wiki/Installation)
 * [Architecture](https://github.com/F-I-D-O/AgentAI/wiki/Architecture)
-* [Build your own bot based on AgentAI](https://github.com/F-I-D-O/AgentAI/wiki/Build-your-own-bot)
+* [Build your own bot based on AgentSCAI](https://github.com/F-I-D-O/AgentAI/wiki/Build-your-own-bot)
