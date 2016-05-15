@@ -43,7 +43,14 @@ To create new action, you have to overide either the `Activity` class or some ac
 
 Now you have your activity, but no agent uses it. To use your activity, add it to some agent goal activity map. There are also other posibilities of using the activity.
 
+### Implement your own agents
+To implement your own agent, either overide `Agent` class or some existing agent. In your agent, you have to implement:
 
-## Implement your custom units
+1 - Constructor, at least the default one
+
+2 - `getDefaultGoal`: this methods is used when the agent hasn't obtained any orders yet. If you don't know what goal should be the default, you can alwazs use `WaitGoal` class.  
+
+TODO - how to use the agent
+
 ## Other Options
 ### Learning
