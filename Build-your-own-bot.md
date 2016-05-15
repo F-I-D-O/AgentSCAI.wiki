@@ -28,6 +28,8 @@ Now the new simple decision is set. You can set as many decisions as you like by
     defaultActivityMap.put(BBSBuildGoal.class, new BBSBuild());
     GameAPI.addSimpleDecisionMap(BuildCommand.class, defaultActivityMap);
 
+There is also a [video tutorial](https://youtu.be/WaUo_MX-CNM) showing how to change simple decisions.
+
 ### Create your own activities
 Creating your own action is essential. It's the breaking point where your AI start to do something new. 
 
