@@ -10,7 +10,7 @@ If you have the project created, you can start coding. Building AI on AgentSCAI 
 * Change simple decisions for units
 * Create your own actions
 * Add your own units
-* Decision module 
+* Decisions 
 * Implement your own commander
 
 ### Change simple decisions
@@ -52,5 +52,23 @@ To implement your own agent, either overide `Agent` class or some existing agent
 
 TODO - how to use the agent
 
-## Other Options
-### Learning
+### Decisions
+For test scenarios or simple AI, simple decisions set by goal-activity maps are enough. But for real AI, sometimes a more complicated aprochach is required. In AgentSCAI, these complex decisions are called decisions and are provided by decision module. If you wanna use decisions, you have to:
+
+1 - create decision module: `DecisionModule decisionModule = new DecisionModule();`
+
+2 - register all agents that you want to take decisions to decision module. Register an agent like this: `decisionModule.registerAgentClass(new YourAgent());`
+
+3 - create decision tables map:
+
+    Map<DecisionTablesMapKey, DecisionTable> decisionTablesMap = new HashMap<>();
+    TreeMap<Double,DecisionModuleActivity> actionMap = new TreeMap<>();
+    actionMap.put(1.0, new YourActivity());
+    DecisionTablesMapKey key =  new DecisionTablesMapKey();
+    key.addParameter(new GoalParameter(YourGoal.class));
+    decisionTablesMap.put(key, new DecisionTable(actionMap));
+
+4 - register decision tables map for agent: `decisionModule.addDecisionTablesMap(YourAgent.class, decisionTablesMap);'
+
+5 - register decision module to GameAPI: `gameAPI.registerModule(decisionModule);`
+
