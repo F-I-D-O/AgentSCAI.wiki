@@ -45,6 +45,8 @@ To create new action, you have to overide either the `Activity` class or some ac
 
 Now you have your activity, but no agent uses it. To use your activity, add it to some agent goal activity map. There are also other posibilities of using the activity.
 
+You can also watch [video tutorial](https://youtu.be/EdlAR6O_FWw) that shows how to implement activity.
+
 ### Implement your own agents
 To implement your own agent, either overide `Agent` class or some existing agent. In your agent, you have to implement:
 
