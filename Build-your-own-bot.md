@@ -28,9 +28,22 @@ Now the new simple decision is set. You can set as many decisions as you like by
     defaultActivityMap.put(BBSBuildGoal.class, new BBSBuild());
     GameAPI.addSimpleDecisionMap(BuildCommand.class, defaultActivityMap);
 
-### Change decisions
-The first thing to try should be changing some decisions
-## Create your own strategy
+### Create your own activities
+Creating your own action is essential. It's the breaking point where your AI start to do something new. 
+
+To create new action, you have to overide either the `Activity` class or some activity derived from it. When you create your activity, you have to implement at least four abstract methods:
+
+1 - `equals`: the equality of two activities. You should implemetn this method the way that it doesn't matter what phase of the activity the agent doing.
+
+2 - `create`: create method is similar to copy constructor. You should copy all properties **that does not represent the state** of the activity to the new instance.
+
+3 - `performAction`: main activity method, this method is called every game frame. Main activity logic belongs here.
+
+4 - `init`: this method is called in first frame of this activity. You could initialize the state of the activity here.
+
+Now you have your activity, but no agent uses it. To use your activity, add it to some agent goal activity map. There are also other posibilities of using the activity.
+
+
 ## Implement your custom units
 ## Other Options
 ### Learning
