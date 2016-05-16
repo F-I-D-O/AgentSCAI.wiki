@@ -20,8 +20,10 @@ We know the structure of the decision making system now, so how it works when so
 
 3. The new key is used to get the right _decision table_ from the _decision tables map_
 
-4. Now it dpends eheter you want to use non-deterministic decisions. If not, the table contains onlz one row that is the chosen activity. Decision process is finished. For the non-deterministic decisions, wait a little bit.
+4. Now it dpends eheter you want to use non-deterministic decisions. If not, the table contains only one row that is the chosen activity. Decision process is finished. For the non-deterministic decisions, wait a little bit.
 
+## Non-deterministic decisions
+To make use of many decision parameters and to make it more difficult for competitors, the random factor can be added to decision making. You can divide the interval between 0 and 1 (or 0% and 100%) to as many posible actions as you want. For example, you can say that if your goal is to rush and your opponent is Protoss, there is 0.7 chance to rush and 0.3 to expand instead. 
 
-
+In the decisin making system, non deterministic decisions is provided bz _decision tables_. You can add more than one row to decision tables to make the process non-deterministic. Each row contain chosen activity and the probability that the row will be chosen.
 
