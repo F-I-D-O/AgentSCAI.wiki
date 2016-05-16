@@ -6,6 +6,6 @@ AgentSCAI is completely based on Multi-agent hierarchical system (hierarchical M
 * [Installation](https://github.com/F-I-D-O/AgentAI/wiki/Installation)
 * [FAQ](https://github.com/F-I-D-O/AgentSCAI/wiki/FAQ)
 * [Demo](https://github.com/F-I-D-O/AgentSCAI/wiki/Demo)
-* *  [Decision module](https://github.com/F-I-D-O/AgentSCAI/wiki/Decision-module) 
+*     [Decision module](https://github.com/F-I-D-O/AgentSCAI/wiki/Decision-module) 
 * [Architecture](https://github.com/F-I-D-O/AgentAI/wiki/Architecture)
 * [Build your own bot based on AgentSCAI](https://github.com/F-I-D-O/AgentAI/wiki/Build-your-own-bot)
