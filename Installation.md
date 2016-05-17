@@ -12,6 +12,14 @@ For runing the AI, you need an original starCraft: Broodwar. It can be bought fo
 
 After game installation, you have to install the 1.16.1 patch. It can be downloaded from the [blizzard article about patching classic games](https://eu.battle.net/support/en/article/200684). Select StarCraft in the select box and download the windows version of the BroodWar patch.
 
+### BWAPI
+BWAPI installer can be downloaded from the [BWAPI release page](https://github.com/bwapi/bwapi/releases). Download the latest version installer and install BWAPI.
+
+After completed installation, locate the chaoslauncher.exe file taht shoul be located in BWAPI/Chaoslaunecher. First, right click the file, then go to properties, go to compatibility tab and check the run as administrator. 
+
+Now run the chaoslauncher.exe. The window with many checkboxes apear, you have to check here the BWAPI. For the better comfort, check the W-MODE too (windowed mode).
+
+
 ## Installation
 ### Download
 Simply clone the repo to your machine. The project has two parts: **framework**, which you shoud not modify in any way and [demo](https://github.com/F-I-D-O/AgentSCAI/wiki/Demo) that demonstartes framework features.
