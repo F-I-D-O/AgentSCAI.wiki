@@ -4,8 +4,9 @@ The following software have to be installed prior to AgentAI:
 * [Starcraft: Brood War](http://us.blizzard.com/en-us/games/sc/) - with latest patch (1.16.1.)
 * [BWAPI](https://github.com/bwapi/bwapi) - latest version
 * [BWTA2](https://bitbucket.org/auriarte/bwta2/overview) - latest version
+* [BWMirror](https://github.com/vjurenka/BWMirror) - latest version
 
-Here are brief guide to install required software. For the detailed description, refer to the projects sites.
+Here are brief guide to install required software. For the detailed description, refer to the projects sites (except for BWMirror, that has to be installed exactly like it is decribed here).
 
 ### StarCraft
 For runing the AI, you need an original starCraft: Broodwar. It can be bought for example on the [blizzard website](http://us.blizzard.com/en-us/games/sc/). 
@@ -19,16 +20,30 @@ After completed installation, locate the chaoslauncher.exe file taht shoul be lo
 
 Now run the chaoslauncher.exe. The window with many checkboxes apear, you have to check here the BWAPI. For the better comfort, check the W-MODE too (windowed mode).
 
+### BWTA
+First download the latest version from the repository [download page](https://bitbucket.org/auriarte/bwta2/downloads).
+
+### BWmirror
+AgentSCAI is a maven project. It uses BWMirror library to connect to BWAPI. Because BWMirror is not on maven, you have to install the library to your local maven repository. To do this, follow these steps:
+
+1 - download BWMirror latest release (jar file) somewhere.
+
+2 - run the following maven command: 
+    mvn install:install-file -Dfile=<path-to-bwmirror-jar> -DgroupId=bwmirror -DartifactId=bwmirror -Dversion=2.5 -Dpackaging=jar
 
 ## Installation
+
 ### Download
 Simply clone the repo to your machine. The project has two parts: **framework**, which you shoud not modify in any way and [demo](https://github.com/F-I-D-O/AgentSCAI/wiki/Demo) that demonstartes framework features.
 
 ### Configure BWAPI
-Only configuration needed is one line in bwapi configuration file. It's located in: ...\StarCraft\bwapi-data\bwapi.ini. Change the line _ai = AI path_ to _ai = NULL_ 
+Only configuration needed is one line in bwapi configuration file. It's located in: ...\StarCraft\bwapi-data\bwapi.ini. Change the line _ai = AI path_ to _ai = NULL_
 
 ### Project configuration
-BWMirror currently don't support 64bit java. You have to set the JRE for the project to 32bit JRE. 
+BWMirror currently don't support 64bit java. You have to set the JRE for the project to 32bit JRE.
+
+### Build
+Build the project by maven. Then build the demo.
 
 ### Run
 Simply run one of the [demo](https://github.com/F-I-D-O/AgentSCAI/wiki/Demo) scenarios from your IDE.
