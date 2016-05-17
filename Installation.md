@@ -6,7 +6,7 @@ The following software have to be installed prior to AgentAI:
 * [BWTA2](https://bitbucket.org/auriarte/bwta2/overview) - latest version
 * [BWMirror](https://github.com/vjurenka/BWMirror) - latest version
 
-Here are brief guide to install required software. For the detailed description, refer to the projects sites (except for BWMirror, that has to be installed exactly like it is decribed here).
+Here are brief guide to install required software. For the detailed description, refer to the projects sites, but you should follow instructions here. Particulary BWMirror has to be installed exactly like it is decribed here.
 
 ### StarCraft
 For runing the AI, you need an original starCraft: Broodwar. It can be bought for example on the [blizzard website](http://us.blizzard.com/en-us/games/sc/). 
@@ -22,6 +22,8 @@ Now run the chaoslauncher.exe. The window with many checkboxes apear, you have t
 
 ### BWTA
 First download the latest version from the repository [download page](https://bitbucket.org/auriarte/bwta2/downloads).
+
+There is three folders in the archive: include, lib and windows. You only need the windows folder. Copy the libraries from there to C:\Windows
 
 ### BWmirror
 AgentSCAI is a maven project. It uses BWMirror library to connect to BWAPI. Because BWMirror is not on maven, you have to install the library to your local maven repository. To do this, follow these steps:
