@@ -29,6 +29,7 @@ AgentSCAI is a maven project. It uses BWMirror library to connect to BWAPI. Beca
 1 - download BWMirror latest release (jar file) somewhere.
 
 2 - run the following maven command: 
+
     mvn install:install-file -Dfile=<path-to-bwmirror-jar> -DgroupId=bwmirror -DartifactId=bwmirror -Dversion=2.5 -Dpackaging=jar
 
 ## Installation
