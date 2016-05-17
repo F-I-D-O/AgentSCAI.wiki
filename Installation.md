@@ -5,7 +5,12 @@ The following software have to be installed prior to AgentAI:
 * [BWAPI](https://github.com/bwapi/bwapi) - latest version
 * [BWTA2](https://bitbucket.org/auriarte/bwta2/overview) - latest version
 
-Refer to the projects sites to learn how to install the software.
+Here are brief guide to install required software. For the detailed description, refer to the projects sites.
+
+### StarCraft
+For runing the AI, you need an original starCraft: Broodwar. It can be bought for example on the [blizzard website](http://us.blizzard.com/en-us/games/sc/). 
+
+After game installation, you have to install the 1.16.1 patch. It can be downloaded from the [blizzard article about patching classic games](https://eu.battle.net/support/en/article/200684). Select StarCraft in the select box and download the windows version of the BroodWar patch.
 
 ## Installation
 ### Download
