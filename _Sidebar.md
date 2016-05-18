@@ -6,6 +6,8 @@
 
 [Demo](https://github.com/F-I-D-O/AgentSCAI/wiki/Demo)
 
+[Javadoc](http://agentscai.fido.ninja/)
+
 [Architecture](https://github.com/F-I-D-O/AgentSCAI/wiki/Architecture)
 * [Decision module](https://github.com/F-I-D-O/AgentSCAI/wiki/Decision-module)
 
