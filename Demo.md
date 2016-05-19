@@ -6,6 +6,8 @@ Demo is a project that demonstrates features of the framework. There are five de
 * Starter: Demo that shows how to use DecisionStorageModule and LearningModule.
 * FormationDemoStarter: This demo shows how to implement some behavior centralized vs. decentralized way. It demonstrates the diferences on the formation example. 
 
+For each demo, you have to set a corresponding race in [bwapi.ini](https://github.com/F-I-D-O/AgentSCAI/wiki/bwapi.ini-customization).
+
 ##Formation Test Scenario
 This scenario shows how you can implement unit fomations centralized or decentralized way. It differs from other scenarios that shows how to build complete AI. It also requieres some configuration.
 
