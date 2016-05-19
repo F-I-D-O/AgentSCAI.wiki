@@ -50,3 +50,8 @@ Build the project by maven. Then build the demo.
 
 ### Run
 Simply run one of the [demo](https://github.com/F-I-D-O/AgentSCAI/wiki/Demo) scenarios from your IDE.
+
+## Next steps
+* [Explore the demo.](https://github.com/F-I-D-O/AgentSCAI/wiki/Demo)
+* [Try to build your own bot.](https://github.com/F-I-D-O/AgentSCAI/wiki/Build-your-own-bot)
+* [Customize the bwapi.ini.](https://github.com/F-I-D-O/AgentSCAI/wiki/BWAPI-customization)
