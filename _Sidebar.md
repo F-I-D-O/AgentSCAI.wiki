@@ -1,6 +1,7 @@
 [Home](https://github.com/F-I-D-O/AgentSCAI/wiki)
 
 [Installation](https://github.com/F-I-D-O/AgentSCAI/wiki/Installation)
+* [Customizatin](https://github.com/F-I-D-O/AgentSCAI/wiki/BWAPI-customization)
 
 [FAQ](https://github.com/F-I-D-O/AgentSCAI/wiki/FAQ)
 
