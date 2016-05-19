@@ -4,6 +4,7 @@ AgentSCAI is completely based on Multi-agent hierarchical system (hierarchical M
 
 # Navigation
 * [Installation](https://github.com/F-I-D-O/AgentAI/wiki/Installation)
+ * [bwapi.ini customization](https://github.com/F-I-D-O/AgentSCAI/wiki/bwapi.ini-customization)
 * [FAQ](https://github.com/F-I-D-O/AgentSCAI/wiki/FAQ)
 * [Demo](https://github.com/F-I-D-O/AgentSCAI/wiki/Demo)
 * [Javadoc](http://agentscai.fido.ninja/)
